@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Jarvis GPT</title>
+  <link rel="stylesheet" href="style/style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css"
+    integrity="sha512-Fo3rlrZj/k7ujTnHg4CGR2D7kSs0v4LLanw2qksYuRlEzO+tcaEPQogQ0KaoGN26/zrn20ImR1DfuLWnOo7aBA=="
+    crossorigin="anonymous">
+  <link rel="shortcut icon" href="images/SENAI-AI 1.png">
+</head>
+
+<body>
+
+  <main>
+    <div class="sidebar"></div>
+
+    <section class="chat">
+      <img src="images/SENAI-AI 1.png" alt="Jarvis GPT" id="jarvis">
+      <h1>SENAI-GPT</h1>
+
+      <div class="pergunta">
+        <input type="text" name="prompt" id="prompt" placeholder="Pergunte algo...">
+        <button id="capture" type="button" class="btn">
+          <i id="mic" class="fas fa-microphone"></i>
+        </button>
+      </div>
+
+      <img src="images/senai_logo.png" alt="Logo do SENAI contendo a sigla da instituição">
+      <button type="button" id="dark-mode-toggle" class="dark-mode-toggle">
+        <i onclick="trocarTema()" class="fas fa-moon"></i>
+      </button>
+    </section>
+  </main>
+
+  <script src="scripts/index.js"></script>
+</body>
+
+</html>
